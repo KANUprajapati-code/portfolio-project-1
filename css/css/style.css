@@ -1,0 +1,419 @@
+*
+{
+    margin:0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+.navbarlogin
+{
+    width: 100%;
+background-color: black;
+    height: 60px;
+    
+}
+.nevbarlogincontenur
+{
+    width: 80%;
+    height: 60px;
+   
+    margin: auto;
+}
+.nevbarlogincontenur ul
+{
+    display: flex;
+    justify-content: end;
+    line-height: 60px;
+    
+}
+.nevbarlogincontenur ul li
+{
+    list-style: none;
+    padding-left: 20px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+.nevbarlogincontenur ul li a
+{
+    text-decoration: none;
+    color: white;
+}
+
+.nevbarmanu
+{
+    width: 100%;
+    height: 80px;
+    background-color: whitesmoke;
+
+}
+.navbaremanuitem
+{
+    width: 80%;
+    height: 80px;
+   
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+.logo
+{
+    width: 20%;
+    height: 40px;
+  
+
+}
+.logo img
+{
+    width: 100%; 
+    height: 40px;
+
+}
+.items ul
+{
+   display: flex;
+   list-style: none;
+  
+}
+.items ul li
+{
+    padding-left: 20px;
+     font-size: 22px;
+     font-family: Arial, Helvetica, sans-serif;
+     text-transform: uppercase;
+     color: black;
+}
+.items ul li a
+{
+    color: black;
+    text-decoration: none;
+}
+.items ul li a::after
+{
+    content: '';
+    border-bottom: 2px solid black;
+    width: 0%;
+    display: block;
+    transition: 0.7s;
+    align-items: center;
+
+    
+}
+.items ul li a:hover::after
+
+{
+    width: 100%;
+}
+.input input
+{
+   width: 100%;
+   height: 40px;
+   border-radius: 20px;
+   border: none;
+   outline: none;
+   background-color: transparent;
+}
+.input
+{
+    height: 40px;
+    width: 20%;
+    position: relative;
+    border-radius: 20px;
+    border: 2px solid black;
+}
+.input i
+{
+  top: 10px;
+  position: absolute;
+  left: 10px;
+}
+::placeholder
+{
+    padding-left: 30px;
+    font-size: 20px;
+    
+}
+.banner 
+{
+    width: 100%;
+    height: 550px;
+  
+}
+.bannercontenur 
+{
+    width: 80%;
+    height: 550px;
+    margin: auto;
+    border-radius: 10px;
+   
+}
+.bannercontenur img
+{
+    width: 100%;
+    height: 550px;
+    margin: auto;
+    border-radius: 10px;
+   
+}
+.hapscetegoy
+{
+    width: 100%;
+    height: 50px;
+   
+}
+.hepscontenur
+{
+    width: 80%;
+    height: 50px;
+    text-align: center;
+    margin: auto;
+    line-height: 50px;
+
+}
+.hapscetegoy h3::before
+{
+    content:"";
+    border: 2px solid black;
+    width: 43%;
+    display: block;
+    position: relative;
+    top: 27px;
+}
+.hapscetegoy h3::after
+{
+    content:"";
+    border: 2px solid black;
+    width: 43%;
+    display: block;
+    position: relative;
+    top: -27px;
+    right: -57%;
+}
+.gallayr
+{
+    width: 100%;
+    height: 650px;
+}
+.galleyrcontenur
+{
+    width: 80%;
+    height: 650px;
+ 
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-content: space-evenly;
+}
+.box
+{
+    width: 24.5%;
+    height: 300px;
+    background-color: aqua;
+    border-radius: 10px;
+
+}.box img
+{
+    width: 100%;
+    height: 300px; 
+    border-radius: 10px;
+}
+.gallayr1
+{
+    width: 100%;
+    height: 850px;
+}
+.galleyrcontenur1
+{
+    width: 80%;
+    height: 850px;
+ 
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: space-between;
+
+  
+}
+.box1
+{
+    width: 24.5%;
+    height: 400px;
+    /* background-color: aqua; */
+    border-radius: 10px;
+
+}
+.box1 video 
+{
+    width: 100%;
+    height: 400px; 
+    border-radius: 10px;
+    overflow: hidden;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+    margin: auto;
+}
+
+.footer
+{
+    width: 100%;
+    background-color: whitesmoke;
+    border: 1px solid gray;
+    border-bottom: none;
+    
+}
+.footercontenur
+{
+    width: 80%;
+    background-color: whitesmoke;
+    height: 300px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    padding: 40px 40px;
+}
+.login h1
+{
+   font-family: Arial, Helvetica, sans-serif;
+     
+   
+}
+.login ul
+{
+    list-style: none;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: black;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.login ul li
+{
+    color: black;
+    padding-top: 10px;
+}
+.login ul li a
+{
+    color: black;
+    text-decoration: none;
+}
+
+.help h1
+{
+   font-family: Arial, Helvetica, sans-serif;
+     text-transform: capitalize;
+   
+}
+.help ul
+{
+    list-style: none;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: black;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.help ul li
+{
+    color: black;
+    padding-top: 10px;
+}
+.help ul li a
+{
+    color: black;
+    text-decoration: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.abuot h1
+{
+   font-family: Arial, Helvetica, sans-serif;
+     text-transform: capitalize;
+   
+}
+.abuot ul
+{
+    list-style: none;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: black;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.abuot ul li
+{
+    color: black;
+    padding-top: 10px;
+}
+.abuot ul li a
+{
+    color: black;
+    text-decoration: none;
+}
+.ligal h1
+{
+   font-family: Arial, Helvetica, sans-serif;
+     text-transform: capitalize;
+   
+}
+.ligal ul
+{
+    list-style: none;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: black;
+    margin-top: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.ligal ul li
+{
+    color: black;
+    padding-top: 10px;
+}
+.ligal ul li a
+{
+    color: black;
+    text-decoration: none;
+}
+.box3
+{
+    height: 50px;
+    width: 50px;
+    background: linear-gradient(red,blue,yellow);
+    border-radius: 50%;
+    float: left;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    
+}
+.foll
+{
+    width: 100%;
+    height: 100px;
+    background-color: whitesmoke;
+
+}
+.follc
+{
+    width: 80%;
+    height: 100px;
+    margin: auto;
+    display:flex;
+    justify-content: center;
+    position: relative;
+    top: 20px;
+}
+.box3 i
+{
+    font-size: 30px;
+    text-align: center;
+    margin: auto;
+}
+ p
+ {
+    text-align: center;
+    background-color: whitesmoke;
+ }
